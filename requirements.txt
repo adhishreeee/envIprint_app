@@ -1,0 +1,9 @@
+streamlit>=1.40
+plotly>=5.20
+pandas
+numpy
+statsmodels>=0.14
+scikit-learn
+prophet
+xgboost
+tensorflow

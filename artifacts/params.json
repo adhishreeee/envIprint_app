@@ -1,0 +1,63 @@
+{
+  "test_start": "2025-11-01",
+  "sarima": {
+    "US": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        12
+      ]
+    ],
+    "India": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        12
+      ]
+    ]
+  },
+  "prophet": {
+    "US": [
+      0.01,
+      "multiplicative"
+    ],
+    "India": [
+      0.1,
+      "multiplicative"
+    ]
+  },
+  "xgb": {
+    "US": {
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "n_estimators": 200
+    },
+    "India": {
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "n_estimators": 200
+    }
+  },
+  "lstm": {
+    "US": [
+      30,
+      64
+    ],
+    "India": [
+      30,
+      32
+    ]
+  }
+}
